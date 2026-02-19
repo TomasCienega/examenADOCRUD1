@@ -1,0 +1,51 @@
+﻿@model examenADOCRUD1.ViewModel.EmpledoVM
+@{
+    ViewData["Title"] = "Editar Empleado";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-info text-white text-center py-3">
+                    <h2 class="h4 mb-0"><i class="bi bi-pencil-square me-2"></i>Modificar Empleado</h2>
+                </div>
+                <div class="card-body p-4 bg-light">
+
+                    <form asp-action="Editar" method="post">
+                        @* --- IMPORTANTE: El ID oculto para que el SP sepa a quién editar --- *@
+                        <input type="hidden" asp-for="RefModeloEmp.IdEmpleado" />
+
+                        <div class="mb-4">
+                            <label asp-for="RefModeloEmp.NombreEmpleado" class="form-label fw-bold">Nombre Completo</label>
+                            <input asp-for="RefModeloEmp.NombreEmpleado" class="form-control form-control-lg shadow-sm" required />
+                            <span asp-validation-for="RefModeloEmp.NombreEmpleado" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">Departamento Asignado</label>
+                            <select asp-for="RefModeloEmp.DepartamentoRef.IdDepartamento" class="form-select form-select-lg shadow-sm"
+                                    asp-items="@(new SelectList(Model.ListaDepartamentos, "IdDepartamento", "NombreDepartamento"))" required>
+                                <option value="">-- Selecciona un departamento --</option>
+                            </select>
+                            <span asp-validation-for="RefModeloEmp.DepartamentoRef.IdDepartamento" class="text-danger small"></span>
+                        </div>
+
+                        <div class="d-flex gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg w-100 shadow-sm">
+                                <i class="bi bi-save me-1"></i> Guardar Cambios
+                            </button>
+                            <a asp-action="Index" class="btn btn-outline-secondary btn-lg w-100 shadow-sm">
+                                Cancelar
+                            </a>
+                        </div>
+                    </form>
+
+                </div>
+                <div class="card-footer text-center py-3 bg-white border-top-0">
+                    <small class="text-muted text-uppercase">ID de Registro: @Model.RefModeloEmp?.IdEmpleado</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
