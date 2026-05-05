@@ -50,8 +50,7 @@
               "RelativeToolTip": "examenADOCRUD1\\Views\\Empleado\\Editar.cshtml",
               "ViewState": "AgIAABgAAAAAAAAAAAAAADIAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-19T05:30:40.675Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T05:30:40.675Z"
             },
             {
               "$type": "Document",
@@ -61,7 +60,7 @@
               "RelativeDocumentMoniker": "examenADOCRUD1\\Views\\Empleado\\Index.cshtml",
               "ToolTip": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\examenADOCRUD1\\examenADOCRUD1\\examenADOCRUD1\\Views\\Empleado\\Index.cshtml",
               "RelativeToolTip": "examenADOCRUD1\\Views\\Empleado\\Index.cshtml",
-              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHkAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAIMAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-02-19T05:21:02.985Z",
               "EditorCaption": ""
@@ -76,8 +75,7 @@
               "RelativeToolTip": "examenADOCRUD1\\ViewModel\\EmpledoVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T01:50:14.012Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T01:50:14.012Z"
             },
             {
               "$type": "Document",
@@ -89,8 +87,7 @@
               "RelativeToolTip": "examenADOCRUD1\\Program.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T03:57:06.16Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T03:57:06.16Z"
             },
             {
               "$type": "Document",
@@ -100,7 +97,7 @@
               "RelativeDocumentMoniker": "examenADOCRUD1\\Controllers\\EmpleadoController.cs",
               "ToolTip": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\examenADOCRUD1\\examenADOCRUD1\\examenADOCRUD1\\Controllers\\EmpleadoController.cs",
               "RelativeToolTip": "examenADOCRUD1\\Controllers\\EmpleadoController.cs",
-              "ViewState": "AgIAAIgAAAAAAAAAAAAcwJYAAABCAAAAAAAAAA==",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAQwG4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-19T03:57:03.38Z",
               "EditorCaption": ""
@@ -115,8 +112,7 @@
               "RelativeToolTip": "examenADOCRUD1\\Data\\EmpleadoData.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAowG0AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T02:29:26.622Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T02:29:26.622Z"
             },
             {
               "$type": "Document",
@@ -128,8 +124,7 @@
               "RelativeToolTip": "examenADOCRUD1\\Models\\Empleado.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T01:47:43.169Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T01:47:43.169Z"
             }
           ]
         }
